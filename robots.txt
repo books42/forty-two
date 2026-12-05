@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://books42.github.io/sitemap.xml
+Sitemap: https://books42.github.io/forty-two/forty-two/sitemap.xml
