@@ -1,5 +1,5 @@
 ---
-layout: pages
+layout: page
 permalink: /42/
 title: 42
 description:  
