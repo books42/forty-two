@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Παρουσίαση του βιβλίου \u00ABΗ μπλε τελεία\u00BB
-date: 2026-12-01 00:00:00
+date: 2026-11-11 00:00:00
 inline: false
 related_posts: false
 ---
