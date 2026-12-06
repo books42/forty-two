@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /blog/
-title: Ιστολόγιο
+title: Νέα
 nav: true
 nav_order: 5
 pagination:
