@@ -1,6 +1,6 @@
 ---
 layout: page
-title: news
+title: Νέα
 permalink: /news/
 nav: true
 description: 
