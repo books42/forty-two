@@ -5,7 +5,6 @@ permalink: /books/
 description: Τα βιβλία μας
 nav: true
 nav_order: 3
-display_categories: []
 horizontal: false
 ---
 
