@@ -8,11 +8,9 @@ category: work
 giscus_comments: false
 ---
 
-<div class="row justify-content-sm-left">
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Giants_Dwarfs_poster_A3.jpg" title="Γίγαντες και νάνοι - Poster" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-8 mt-3 mt-md-0">
+<div style="float: right; width: 35%; max-width: 220px; margin: 0 0 1rem 1.5rem;">
+  {% include figure.liquid path="assets/img/Giants_Dwarfs_poster_A3.jpg" title="Γίγαντες και νάνοι - Poster" class="img-fluid" alt="Γίγαντες και νάνοι - Poster" %}
+</div>
 
 > Ήταν μια νύχτα υπέροχη,
 μια τέτοια νύχτα, που μπορεί να υπάρξει
@@ -23,10 +21,6 @@ giscus_comments: false
 τάχα δυνατό κάτω απ’ ένα τέτοιον ουρανό
 να ζουν διάφοροι θυμωμένοι κι’ ιδιότροποι άνθρωποι;<br>
 > <p style="text-align: right;">Φιόντορ Ντοστογιέφσκι,<br><em>Λευκές νύχτες, 1848</em></p>
-</div>
-</div>
-<div class="caption">
-</div>
 
 ---
     
