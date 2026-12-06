@@ -8,7 +8,7 @@ category: work
 related_publications: false
 ---
 
-<div style="float: left; width: 35%; max-width: 220px; margin: 0 0 1rem 1.5rem;">
+<div style="float: right; width: 35%; max-width: 220px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/Blue_dot_poster_A3.jpg" title="Μπλε τελεία - Poster" class="img-fluid" alt="Μπλε τελεία - Poster" %}
 </div>
 
