@@ -6,7 +6,7 @@ nav_order: 8
 dropdown: true
 children:
   - title: Βιβλιοθήκη
-    permalink: /books/
+    permalink: /book-shelf/
   - title: divider
   - title: Ιστολόγιο
     permalink: /blog/
