@@ -31,7 +31,7 @@ related_publications: false
 
 <div class="row justify-content-sm-left">
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Blue_dot_poster A3.jpg" title="Μπλε τελεία - Poster" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/Blue_dot_poster_A3.jpg" title="Μπλε τελεία - Poster" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-8 mt-3 mt-md-0">
 Δεν υπάρχουν πια έρημοι. Δεν υπάρχουν 
