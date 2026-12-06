@@ -8,7 +8,7 @@ category: work
 giscus_comments: false
 ---
 
-<div style="float: right; width: 35%; max-width: 220px; margin: 0 0 1rem 1.5rem;">
+<div style="float: left; width: 35%; max-width: 220px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/Giants_Dwarfs_poster_A3.jpg" title="Γίγαντες και νάνοι - Poster" class="img-fluid" alt="Γίγαντες και νάνοι - Poster" %}
 </div>
 
