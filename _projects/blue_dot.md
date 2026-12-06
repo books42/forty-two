@@ -19,7 +19,7 @@ related_publications: true
 
 **ISBN13**: 9786181004372
 
-**Εκδότης**: [ΔΙΟΠΤΡΑ](https://www.dioptra.gr/)
+**Εκδότης**: [ΔΙΟΠΤΡΑ](https://www.dioptra.gr/seires/series-42)
 
 **Αριθμός σελίδων**": 200
 
