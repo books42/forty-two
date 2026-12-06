@@ -14,6 +14,6 @@ related_posts: false
 
 Η συζήτηση φτάνει και στο «42» του Douglas Adams, στο νόημα της έρευνας και στο δέος του νυχτερινού ουρανού, που, όπως λέει, εξακολουθεί να τον εντυπωσιάζει.
 
-▶ Δείτε ολόκληρη τη συνέντευξη: https://www.youtube.com/watch?v=5PFR8cqD-4w
+▶ Δείτε ολόκληρη τη συνέντευξη: <a href="https://www.youtube.com/watch?v=5PFR8cqD-4w">https://www.youtube.com/watch?v=5PFR8cqD-4w</a>
 
-📰 Το άρθρο στο #FACT: https://factnews.gr/dailyfacts/kyriaki-29-noemvriou-gigantes-kai-nanoi
+📰 Το άρθρο στο #FACT: <a href="https://factnews.gr/dailyfacts/kyriaki-29-noemvriou-gigantes-kai-nanoi">https://factnews.gr/dailyfacts/kyriaki-29-noemvriou-gigantes-kai-nanoi</a>
