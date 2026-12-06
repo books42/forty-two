@@ -13,7 +13,7 @@ related_publications: true
 ### **Χαρακτηριστικά**
 **Τίτλος**: [Η μπλε τελεία](https://www.dioptra.gr/vivlia/istoria-filosofia-politismoi/i-mple-teleia)
 
-**Συγγραφέας**: <a href="https://www.geol.uoa.gr/prosopiko/meli_dep/anaplirotes_kathigites/maria_chatzaki">Μαρία Χατζάκη</a>
+**Συγγραφέας**: [Μαρία Χατζάκη]({{ '/authors/' | relative_url }}#hatzaki)
 
 **Επιστημονική επιμελήτρια (peer review)**: [Χριστίνα Αναγνωστοπούλου](https://people.auth.gr/chanag/)
 
