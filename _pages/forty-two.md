@@ -6,9 +6,6 @@ description: Σημείωμα Επιμελητών της Σειράς Forty-Two
 nav: true
 nav_order: 1
 ---
-
-
-{% include figure.liquid path="assets/img/42Logo_black.jpg" class="img-fluid rounded z-depth-1" alt="Forty-Two" %}
  
 ## Σημείωμα Επιμελητών της Σειράς Forty-Two {#simeioma}
  
