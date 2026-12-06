@@ -13,11 +13,11 @@ related_publications: true
 ---
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
+    <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/Blue_dot_poster A3.jpg" title="Μπλε τελεία - Poster" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Blue_dot_poster A3.jpg" title="Μπλε τελεία - Poster" class="img-fluid rounded z-depth-1" %}
+        I just need text
     </div>
 </div>
 <div class="caption">
