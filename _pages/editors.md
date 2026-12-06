@@ -4,7 +4,7 @@ permalink: /editors/
 title: Επιμελητές
 description: Επιμελητές της Σειράς 42
 nav: true
-nav_order: 2
+nav_order: 4
 
 profiles:
   # if you want to include more than one profile, just replicate the following block
