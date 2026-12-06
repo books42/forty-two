@@ -2,7 +2,7 @@
 layout: page
 title: Ανάμεσα σε γίγαντες και νάνους
 description: Μια συζήτηση για τα αστέρια
-img: assets/img/3.jpg
+img: assets/img/giants_dwarfs.jpg
 importance: 2
 category: work
 giscus_comments: true
