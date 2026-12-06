@@ -1,1 +1,0 @@
-Nikolopoulos is not awesome
