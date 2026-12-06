@@ -39,22 +39,3 @@ related_publications: false
 
 **Ημερομηνία έκδοσης**: 21/10/2026
 
-<!---
----
-
-<div class="row justify-content-sm-left">
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/Blue_dot_poster_A3.jpg" title="Μπλε τελεία - Poster" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-8 mt-3 mt-md-0">
-Δεν υπάρχουν πια έρημοι. Δεν υπάρχουν 
-πια νησιά. Αισθάνεσαι όμως την ανάγκη τους.
-Για να καταλάβεις τον κόσμο, χρειάζεται
-καμιά φορά να κοιτάξεις αλλού.
-Αλμπέρ Καμύ, Το καλοκαίρι, 1954
-</div>
-</div>
-<div class="caption">
-
-</div>
---->
