@@ -17,7 +17,7 @@ related_publications: true
         {% include figure.liquid path="assets/img/Blue_dot_poster A3.jpg" title="Μπλε τελεία - Poster" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        can I put text?
+        {% include figure.liquid path="assets/img/Blue_dot_poster A3.jpg" title="Μπλε τελεία - Poster" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
