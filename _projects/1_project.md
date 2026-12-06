@@ -2,7 +2,7 @@
 layout: page
 title: Η μπλε τελεία
 description: Μια συζήτηση για το κλίμα
-img: assets/img/12.jpg
+img: assets/img/blue_dot.jpg
 importance: 1
 category: work
 related_publications: true
