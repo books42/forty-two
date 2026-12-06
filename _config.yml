@@ -199,8 +199,8 @@ newsletter:
 # -----------------------------------------------------------------------------
 
 collections:
-  bookshelf:
-    output: true
+  books:
+    output: false
   news:
     defaults:
       layout: post
