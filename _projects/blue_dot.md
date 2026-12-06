@@ -21,7 +21,7 @@ related_publications: false
 
 **Εκδότης**: [ΔΙΟΠΤΡΑ](https://www.dioptra.gr/seires/series-42)
 
-**Αριθμός σελίδων**": 200
+**Αριθμός σελίδων**: 200
 
 **Διαστάσεις**: 21x14
 
