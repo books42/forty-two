@@ -2,7 +2,8 @@
 layout: profiles
 permalink: /authors/
 title: Συγγραφείς
-description: members of the lab or group
+description:  Οι Συγγραφείς
+χαίρουν της ιδιαίτερης εκτίμησης των Επιμελητών της Σειράς Forty-Two, ενώ σε κάποιες περιπτώσεις ισχύει και το αντίστροφο.
 nav: true
 nav_order: 7
 
