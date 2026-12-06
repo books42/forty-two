@@ -1,1 +1,0 @@
-Kostas Dialynas is awesome?
