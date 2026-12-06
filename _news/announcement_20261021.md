@@ -6,4 +6,6 @@ inline: true
 related_posts: false
 ---
 
-Τα πρώτα δύο βιβλία της Σειράς 42 βρίσκονται στα <a href="https://www.dioptra.gr/seires/series-42">βιβλιοπωλεία</a>!
+Τα πρώτα δύο βιβλία της
+[Σειράς 42]({{ '/books/' | relative_url }})
+βρίσκονται στα <a href="https://www.dioptra.gr/seires/series-42">βιβλιοπωλεία</a>!
