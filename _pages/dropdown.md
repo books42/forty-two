@@ -8,6 +8,4 @@ children:
   - title: Βιβλιοθήκη
     permalink: /book-shelf/
   - title: divider
-  - title: Ιστολόγιο
-    permalink: /blog/
 ---
