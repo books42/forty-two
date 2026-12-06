@@ -10,7 +10,7 @@ nav_order: 1
 <!--## Σημείωμα Επιμελητών της Σειράς Forty-Two {#simeioma}-->
 
 <div style="float: right; width: 35%; max-width: 220px; margin: 0 0 1rem 1.5rem;">
-  {% include figure.liquid path="assets/img/42Logo_pink.jpg" class="img-fluid" alt="Forty-Two" %}
+  {% include figure.liquid path="assets/img/42Logo_animated.gif" class="img-fluid" alt="Forty-Two" %}
 </div>
 
 > «Εντάξει», είπε η Βαθιά Σκέψη. «Η απάντηση στο μεγάλο ερώτημα…»<br>
