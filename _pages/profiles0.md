@@ -1,7 +1,7 @@
 ---
 layout: profiles
 permalink: /editors/
-title: Επιμελητές της σειράς 42
+title: Επιμελητές
 description: members of the lab or group
 nav: true
 nav_order: 7
