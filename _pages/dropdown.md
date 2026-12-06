@@ -1,13 +1,13 @@
 ---
 layout: page
-title: submenus
+title: Περισσότερα
 nav: true
 nav_order: 8
 dropdown: true
 children:
-  - title: bookshelf
+  - title: Βιβλιοθήκη
     permalink: /books/
   - title: divider
-  - title: blog
+  - title: Ιστολόγιο
     permalink: /blog/
 ---
