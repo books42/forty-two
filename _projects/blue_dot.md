@@ -15,11 +15,11 @@ related_publications: true
 
 **Συγγραφέας**: <a href="https://www.geol.uoa.gr/prosopiko/meli_dep/anaplirotes_kathigites/maria_chatzaki">Μαρία Χατζάκη</a>
 
-**Επιστημονική επιμελήτρια (peer review)**: Χριστίνα Αναγνωστοπούλου
+**Επιστημονική επιμελήτρια (peer review)**: [Χριστίνα Αναγνωστοπούλου](https://people.auth.gr/chanag/)
 
 **ISBN13**: 9786181004372
 
-**Εκδότης**: ΔΙΟΠΤΡΑ
+**Εκδότης**: [ΔΙΟΠΤΡΑ](https://www.dioptra.gr/)
 
 **Αριθμός σελίδων**": 200
 
