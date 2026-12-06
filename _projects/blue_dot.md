@@ -8,18 +8,9 @@ category: work
 related_publications: true
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+«Το όριο του 1,5°C για την υπερθέρμανση του πλανήτη δεν είναι ένας αυθαίρετος ή πολιτικά καθορισμένος αριθμός, αλλά ένας επιστημονικός στόχος που προκύπτει από δεκαετίες έρευνας για τη σχέση μεταξύ της αύξησης της μέσης παγκόσμιας θερμοκρασίας και των επιπτώσεων στα οικοσυστήματα και στις ανθρώπινες κοινωνίες. Βασίζεται στη φυσική και στη χημεία των αερίων του θερμοκηπίου, καθώς και στο πόση υπερθέρμανση είναι πιθανό να προκαλέσει σοβαρές επιπτώσεις. Προφανώς, δεν υπάρχει κάποιο απότομο “κατώφλι” στον 1,5°C, η τιμή αυτή επιλέχθηκε ως ένα στρογ­γυλό, συμβολικό και επικοινωνιακά ισχυρό σημείο αναφοράς. Κάθε κλάσμα βαθμού Κελσίου έχει σημασία, αφού ακόμα και μικρές αυξήσεις της θερμοκρασίας οδηγούν σε ολοένα και πιο σοβαρές επιπτώσεις, με ιδιαίτερη επιδείνωση όσο πλησιάζουμε και ξεπερνάμε τον 1,5°C».
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
-
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+---
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
