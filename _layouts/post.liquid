@@ -74,6 +74,12 @@ layout: default
     </div>
   </article>
 
+ {% if page.collection == 'news' %}
+    <p class="mt-4">
+      <a href="{{ '/news/' | relative_url }}">&larr; Πίσω στα Νέα</a>
+    </p>
+  {% endif %}
+
   {% if page.citation %}
     {% include citation.liquid %}
   {% endif %}
