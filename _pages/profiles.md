@@ -4,7 +4,7 @@ permalink: /authors/
 title: Συγγραφείς
 description:  Οι Συγγραφείς χαίρουν της ιδιαίτερης εκτίμησης των Επιμελητών της Σειράς Forty-Two, ενώ σε κάποιες περιπτώσεις ισχύει και το αντίστροφο.
 nav: true
-nav_order: 7
+nav_order: 4
 
 profiles:
   # if you want to include more than one profile, just replicate the following block
