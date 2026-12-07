@@ -25,7 +25,6 @@ giscus_comments: false
 Κατεβάστε το [Poster](https://github.com/books42/forty-two/blob/main/assets/img/Giants_Dwarfs_poster_A3.jpg)
 
 <br>
-<br>
 
 ---
     
