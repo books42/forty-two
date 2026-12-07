@@ -1,3 +1,3 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
-Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Η Σειρά Forty-Two επιθυμεί τον διάλογο και καλωσορίζει σχόλια, ερωτήσεις, παρατηρήσεις/κριτική ή/και τις προτάσεις των αναγνωστών/τριών της. Για παρατηρήσεις, σχόλια, σκέψεις και άλλες προτάσεις προς τους επιμελητές της Σειράς ή τους [Συγγραφείς](https://forty-two.gr/authors/), σας ενθαρρύνουμε να χρησιμοποιήσετε την ηεκτρονική μας διεύθυνση [info@forty-two.gr](info@forty-two.gr).
+
+Η Σειρά Froty-Two δεν διαθέτει σύστημα υποβολής (submission system) για πιθανά θέματα/βιβλία. Παρακαλούμε να επικοινωνείτε μαζί μας μέσω e-mail πριν υποβάλετε το κείμενό σας.
