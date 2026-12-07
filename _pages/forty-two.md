@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /42/
-title: Σημείωμα 
+title: Σημείωμα-42 
 description: Σημείωμα Επιμελητών της Σειράς Forty-Two 
 nav: true
 nav_order: 1
