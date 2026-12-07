@@ -12,6 +12,9 @@ related_publications: false
   {% include figure.liquid path="assets/img/Blue_dot_poster_A3.jpg" title="Μπλε τελεία - Poster" class="img-fluid" alt="Μπλε τελεία - Poster" %}
 </div>
 
+<br>
+<br>
+
 > Δεν υπάρχουν πια έρημοι. Δεν υπάρχουν 
 πια νησιά. Αισθάνεσαι όμως την ανάγκη τους.
 Για να καταλάβεις τον κόσμο, χρειάζεται
