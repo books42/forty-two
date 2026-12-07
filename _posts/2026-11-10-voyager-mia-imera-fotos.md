@@ -10,6 +10,10 @@ related_posts: false
 διοργανώνει ημερίδα με αφορμή την ιστορικής σημασίας συγκυρία όπου το διαστημόπλοιο Voyager 1 θα βρεθεί στην κατάλληλη απόσταση, 
 περίπου 26 δισεκατομμύρια χιλιόμετρα, ώστε η επικοινωνία με τη Γη να απαιτεί ακριβώς 24 ώρες, ή διαφορετικά “μια ημέρα φωτός”.
 
+<div style="float: right; width: 45%; max-width: 220px; margin: 0 0 1rem 1.5rem;">
+  {% include figure.liquid path="assets/img/Voyager_LightDay_Athens.jpg" class="img-fluid" alt="Voyager OLD Athens Poster" %}
+</div>
+
 Οι αποστολές [Voyager](https://science.nasa.gov/mission/voyager/), με επικεφαλής την Αμερικανική Υπηρεσία Διαστήματος (National Aeronautics and Space Administration; NASA) βρίσκονται στο διάστημα εδώ και 49 χρόνια. Η ημερίδα θα πραγματοποιηθεί στις 10 Νοεμβρίου 2026, 09:30 - 18:00, στην Ακαδημία Αθηνών (Πανεπιστημίου 28, 10679, Αθήνα), με ομιλητές/ήτριες τις/τους: 
 - Lennard Fisk (Πρώην NASA Associate Administrator for Science and Applications)
 - Ralph L. McNutt Jr. (Eπικεφαλής των Επιστημών του Διαστήματος στο Εργαστήριο Εφαρμοσμένης Φυσικής του Πανεπιστημίου Johns Hopkins)
@@ -22,4 +26,6 @@ related_posts: false
 - Kostas Dialynas (∆ιευθύνων το ΚΕ.Δ.Ε.Τ., μέλος του SSEWG της ESA, 
 Συν-Ερευνητής των Voyager 1 και Voyager 2).
 
-[Περισσότερες πληροφορίες](https://www.academyofathens.gr/el/ereyna/kentra/ereyna-diastimatos/nea/anakoinoseis)
+Περισσότερες πληροφορίες στην [Ιστοσελίδα του ΚΕ.Δ.Ε.Τ.](https://www.academyofathens.gr/el/ereyna/kentra/ereyna-diastimatos/nea/anakoinoseis)
+
+Δείτε ολόκληρη την εκδήλωση: https://www.youtube.com/watch?v=kvTln7wfA48
