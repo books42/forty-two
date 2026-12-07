@@ -6,7 +6,7 @@ categories: νέα
 related_posts: false
 ---
 
-Η [Μαρία Χατζάκη]({{ '/authors/' | relative_url }}), συγγραφέας του βιβλίου [*Η μπλε τελεία*]({{ '/projects/blue_dot/' | relative_url }}) της Σειράς **Forty-Two**, μίλησε στις 15 Νοεμβρίου 2026 με τη δημοσιογράφο Έλλη Σπυροπούλου στον **Alpha Radio 98.9**.
+Η [Μαρία Χατζάκη]({{ '/authors/' | relative_url }}), συγγραφέας του βιβλίου [Η μπλε τελεία](https://www.dioptra.gr/vivlia/istoria-filosofia-politismoi/i-mple-teleia) της Σειράς **Forty-Two**, μίλησε στις 15 Νοεμβρίου 2026 με τη δημοσιογράφο Έλλη Σπυροπούλου στον **Alpha Radio 98.9**.
 
 **Η συνέντευξη ξεκινά στο 44:25 της εκπομπής.** Πατήστε play και μετακινηθείτε στο 44:25, ή ανοίξτε την [απευθείας στο σημείο της συνέντευξης](https://soundcloud.com/aradio989/elli-spyropoyloy-15-11-26#t=44:25).
 
