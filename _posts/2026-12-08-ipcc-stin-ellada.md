@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Η IPCC στην Ελλάδα (Πανεπιστήμιο Αθήνας)"
+title: "Η IPCC στην Ελλάδα (Πανεπιστήμιο Αθηνών)"
 date: 2026-12-08 12:00:00+0200
 categories: νέα
 related_posts: false
