@@ -12,6 +12,10 @@ related_posts: false
 - Prof. Sir Jim Skea, Πρόεδρο της IPCC
 - Aïda Diongue-Niang, Αντιπρόεδρο της Ομάδας Εργασίας Ι (Working Group I) της IPCC
 
+ <div style="float: right; width: 35%; max-width: 220px; margin: 0 0 1rem 1.5rem;">
+  {% include figure.liquid path="assets/img/IPCC_08Dec2026_Athens.jpg" class="img-fluid" alt="IPCC Athens Poster" %}
+</div>
+
 Μετά τις ομιλίες θα ακολουθήσει ανοιχτή συζήτηση με το κοινό, με συντονισμό από τη 
 [Μαρία Χατζάκη (ΕΚΠΑ)]({{ '/authors/' | relative_url }}#hatzaki) και τον Χρήστο Γιανακόπουλο (Εθνικό Αστεροσκοπείο Αθηνών).
 
