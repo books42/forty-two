@@ -22,6 +22,8 @@ giscus_comments: false
 να ζουν διάφοροι θυμωμένοι κι’ ιδιότροποι άνθρωποι;<br>
 > <p style="text-align: right;">Φιόντορ Ντοστογιέφσκι,<br><em>Λευκές νύχτες, 1848</em></p>
 
+Κατεβάστε το [Poster](https://github.com/books42/forty-two/blob/main/assets/img/Giants_Dwarfs_poster_A3.jpg)
+
 <br>
 <br>
 
