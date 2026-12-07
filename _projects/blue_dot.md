@@ -21,6 +21,7 @@ related_publications: false
 καμιά φορά να κοιτάξεις αλλού.<br>
 > <p style="text-align: right;">Αλμπέρ Καμύ,<br><em>Το καλοκαίρι, 1954</em></p>
 
+Κατεβάστε το [Poster](https://github.com/books42/forty-two/blob/main/assets/img/Blue_dot_poster_A3.jpg)
 <br>
 
 ---
