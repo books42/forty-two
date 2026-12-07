@@ -16,3 +16,5 @@ related_posts: false
 - γιατί δύο ερευνητές αποφάσισαν να ξεκινήσουν μια σειρά επιστημονικών βιβλίων με τις εκδόσεις Διόπτρα.
 
 Ακούστε ολόκληρο το επεισόδιο στο [News 24/7](https://www.news247.gr/podcasts/explainer/ki-an-vroume-exogiinous-ti-tha-ginei-dio-epistimones-apantoun/).
+
+Δείτε τα [βιβλία της Σειράς **Forty-Two**](https://forty-two.gr/books/) 
