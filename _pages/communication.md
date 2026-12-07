@@ -4,7 +4,7 @@ permalink: /communication/
 title: Επικοινωνία
 description: Επικοινωνία με τους Επιμελητές της Σειράς 42
 nav: true
-nav_order: 6
+nav_order: 5
 
 profiles:
   # if you want to include more than one profile, just replicate the following block
