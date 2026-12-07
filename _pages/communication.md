@@ -11,7 +11,7 @@ profiles:
   # and create one content file for each profile inside _pages/
   - align: left
     image: communicate.jpg
-    content: about_editors.md
+    content: about_communication.md
     image_circular: false # crops the image to make it circular
     
 ---
