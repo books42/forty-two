@@ -1,8 +1,1 @@
-<a href="https://www.physik.uni-hamburg.de/en/iexp/gruppe-nikolopoulos.html">Κωνσταντίνος Νικολόπουλος</a>, 
-Καθηγητής Φυσικής στα Πανεπιστήμια του Αμβούργου και του Μπέρμιγχαμ που αναζητά την προέλευση της μάζας 
-και διατέλεσε συντονιστής της υπο­ομάδας H&rarr;ZZ του πειράματος ATLAS
-κατά την ανακάλυψη του μποζονίου Higgs.
- 
-[Κωνσταντίνος Διαλυνάς](https://www.academyofathens.gr/el/personel/konstantinos-dialynas), Διευθύνων το Κέντρο Διαστημικής Έρευνας και Τεχνολογίας της Ακαδη­μίας Αθηνών και μέλος των διαστημικών αποστολών Voyager, Cassini-Huygens, JUpiter ICy moons Explorer (JUICE).
- 
-Οι δημιουργοί και επιμελητές της Σειράς Forty-Two (42) ξεκίνησαν τη γνωριμία τους στο Πρόγραμμα Μεταπτυχιακών Σπου­δών του Τμήματος Φυσικής του Εθνικού και Καποδιστριακού Πανεπιστημίου Αθήνας το 2004. Μοιράζονται ένα κοινό πάθος για την επικοινωνία της επιστήμης.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
