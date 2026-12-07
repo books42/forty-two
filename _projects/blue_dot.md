@@ -22,8 +22,6 @@ related_publications: false
 > <p style="text-align: right;">Αλμπέρ Καμύ,<br><em>Το καλοκαίρι, 1954</em></p>
 
 <br>
-<br>
-<br>
 
 ---
 ### **Περιγραφή**
