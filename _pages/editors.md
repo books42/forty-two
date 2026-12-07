@@ -2,7 +2,7 @@
 layout: profiles
 permalink: /editors/
 title: Επιμελητές
-description: Επιμελητές της Σειράς 42
+description: Δημιουργοί και Επιμελητές της Σειράς 42
 nav: true
 nav_order: 4
 
