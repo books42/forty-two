@@ -29,3 +29,5 @@ related_posts: false
 Περισσότερες πληροφορίες στην [Ιστοσελίδα του ΚΕ.Δ.Ε.Τ.](https://www.academyofathens.gr/el/ereyna/kentra/ereyna-diastimatos/nea/anakoinoseis)
 
 Δείτε ολόκληρη την εκδήλωση: <a href="https://www.youtube.com/watch?v=kvTln7wfA48">https://www.youtube.com/watch?v=kvTln7wfA48</a> 
+
+Σχετικό βιβλίο: [Ανάμεσα σε γίγαντες και νάνους](https://www.dioptra.gr/vivlia/istoria-filosofia-politismoi/anamesa-se-gigantes-kai-nanous) του [Γιάννη Κοντογιάννη]({{ '/authors/' | relative_url }}#kontogiannis).
