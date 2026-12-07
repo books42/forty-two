@@ -21,6 +21,8 @@ related_publications: false
 καμιά φορά να κοιτάξεις αλλού.<br>
 > <p style="text-align: right;">Αλμπέρ Καμύ,<br><em>Το καλοκαίρι, 1954</em></p>
 
+Κατέβασε το [πόστερ της Μπλε τελείας](https://github.com/books42/forty-two/blob/main/assets/img/Blue_dot_poster_A3.jpg)
+
 <br>
 
 ---
@@ -41,8 +43,6 @@ related_publications: false
 **Αριθμός σελίδων**: 200
 
 **Διαστάσεις**: 21x14
-
-Κατέβασε το [πόστερ της Μπλε τελείας](https://github.com/books42/forty-two/blob/main/assets/img/Blue_dot_poster_A3.jpg)
 
 **Ημερομηνία έκδοσης**: 21/10/2026
 
