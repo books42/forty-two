@@ -42,5 +42,7 @@ related_publications: false
 
 **Διαστάσεις**: 21x14
 
+Κατέβασε το [πόστερ της Μπλε τελείας](https://github.com/books42/forty-two/blob/main/assets/img/Blue_dot_poster_A3.jpg)
+
 **Ημερομηνία έκδοσης**: 21/10/2026
 
