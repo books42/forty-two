@@ -13,7 +13,6 @@ related_posts: false
 - Aïda Diongue-Niang, Αντιπρόεδρο της Ομάδας Εργασίας Ι (Working Group I) της IPCC
 
 {% include figure.liquid path="assets/img/IPCC_08Dec2026_Athens.jpg" class="img-fluid" width="30%" alt="IPCC Athens Poster" %} 
-
 Μετά τις ομιλίες θα ακολουθήσει ανοιχτή συζήτηση με το κοινό, με συντονισμό από τη 
 [Μαρία Χατζάκη (ΕΚΠΑ)]({{ '/authors/' | relative_url }}#hatzaki) και τον Χρήστο Γιανακόπουλο (Εθνικό Αστεροσκοπείο Αθηνών).
 
