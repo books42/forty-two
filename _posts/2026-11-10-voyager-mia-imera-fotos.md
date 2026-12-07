@@ -28,4 +28,4 @@ related_posts: false
 
 Περισσότερες πληροφορίες στην [Ιστοσελίδα του ΚΕ.Δ.Ε.Τ.](https://www.academyofathens.gr/el/ereyna/kentra/ereyna-diastimatos/nea/anakoinoseis)
 
-Δείτε ολόκληρη την εκδήλωση: https://www.youtube.com/watch?v=kvTln7wfA48
+Δείτε ολόκληρη την εκδήλωση: <a href="https://www.youtube.com/watch?v=kvTln7wfA48">https://www.youtube.com/watch?v=kvTln7wfA48</a> 
