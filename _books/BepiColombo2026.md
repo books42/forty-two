@@ -22,6 +22,4 @@ The image shows a false-colour view of Mercury produced using data from NASA’s
 
 Read more in the relevant Nature article: [https://doi.org/10.1038/d41586-026-03803-8](https://doi.org/10.1038/d41586-026-03803-8)
 
-Direct link to pdf article: [file:///home/kdialynas/Downloads/d41586-026-03803-8.pdf](file:///home/kdialynas/Downloads/d41586-026-03803-8.pdf)
-
 
