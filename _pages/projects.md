@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Βιβλία
-permalink: /books/
+permalink: /42books/
 description: Τα βιβλία μας
 nav: true
 nav_order: 2
