@@ -10,7 +10,7 @@ related_posts: false
 διοργανώνει ημερίδα με αφορμή την ιστορικής σημασίας συγκυρία όπου το διαστημόπλοιο Voyager 1 θα βρεθεί στην κατάλληλη απόσταση, 
 περίπου 26 δισεκατομμύρια χιλιόμετρα, ώστε η επικοινωνία με τη Γη να απαιτεί ακριβώς 24 ώρες, ή διαφορετικά “μια ημέρα φωτός”.
 
-Οι αποστολές [Voyager](https://science.nasa.gov/mission/voyager/), με επικεφαλής την Αμερικανική Υπηρεσία Διαστήματος (National Aeronautics and Space Administration; NASA) βρίσκονται στο διάστημα εδώ και 49 χρόνια. Η ημερίδα θα πραγματοποιηθεί στις 10 Νοεμβρίου 2026, 09:30 - 18:00, στην Ακαδημία Αθηνών (Πανεπιστημίου 28, 10679, Αθήνα), με ομιλητές/ήτριες τις/τους: 
+Οι αποστολές [Voyager](https://science.nasa.gov/mission/voyager/), με επικεφαλής την Αμερικανική Υπηρεσία Διαστήματος (National Aeronautics and Space Administration; NASA), βρίσκονται στο διάστημα εδώ και 49 χρόνια. Η ημερίδα θα πραγματοποιηθεί στις 10 Νοεμβρίου 2026, 09:30 - 18:00, στην Ακαδημία Αθηνών (Πανεπιστημίου 28, 10679, Αθήνα), με ομιλητές/ήτριες τις/τους: 
 - Lennard Fisk (Πρώην NASA Associate Administrator for Science and Applications)
 - Ralph L. McNutt Jr. (Eπικεφαλής των Επιστημών του Διαστήματος στο Εργαστήριο Εφαρμοσμένης Φυσικής του Πανεπιστημίου Johns Hopkins)
 - Nicola Fox (NASA Associate Administrator for the Science Mission Directorate)
