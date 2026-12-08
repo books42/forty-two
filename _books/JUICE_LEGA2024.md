@@ -1,7 +1,7 @@
 ---
 layout: book-review
 title: Jupiter mission will attempt first-ever fly-by that harnesses Earth and Moon’s gravity
-author: Davide Castelvecchi
+author: Elizabeth Gibney
 cover: assets/img/book_covers/Juice_LEGA2024.jpg
 olid: # use Open Library ID to fetch cover (if no `cover` is provided)
 isbn: # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
