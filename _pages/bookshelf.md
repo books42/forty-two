@@ -1,7 +1,7 @@
 ---
 layout: book-shelf
 title: bookshelf
-permalink: /books-shelf/
+permalink: /book-shelf/
 nav: true
 nav_order: 6
 collection: books
