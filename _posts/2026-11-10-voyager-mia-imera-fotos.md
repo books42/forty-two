@@ -18,7 +18,7 @@ related_posts: false
 - Lennard Fisk (Πρώην NASA Associate Administrator for Science and Applications)
 - Ralph L. McNutt Jr. (Eπικεφαλής των Επιστημών του Διαστήματος στο Εργαστήριο Εφαρμοσμένης Φυσικής του Πανεπιστημίου Johns Hopkins)
 - Nicola Fox (NASA Associate Administrator for the Science Mission Directorate)
-- Thomas Zurbucken (Πρώην NASA Associate Administrator for the Science Mission Directorate)
+- Thomas Zurbuchen (Πρώην NASA Associate Administrator for the Science Mission Directorate)
 - Nick Sergis (Διευθύνων Σύμβουλος του Ελληνικού Κέντρου Διαστήματος)
 - Athena Coustenis (Διευθύντρια Ερευνών στο CNRS στο Αστεροσκοπείο του Παρισιού)
 - Stamatios M. Krimigis (Τέως Πρόεδρος της Ακαδημίας Αθηνών, 
