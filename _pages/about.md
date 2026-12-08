@@ -1,6 +1,6 @@
 ---
 layout: about
-title: Σχετικά
+title: 42
 permalink: /
 subtitle:
 
