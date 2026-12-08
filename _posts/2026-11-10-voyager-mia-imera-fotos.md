@@ -16,14 +16,14 @@ related_posts: false
 
 Οι αποστολές [Voyager](https://science.nasa.gov/mission/voyager/), με επικεφαλής την Αμερικανική Υπηρεσία Διαστήματος (National Aeronautics and Space Administration; NASA) βρίσκονται στο διάστημα εδώ και 49 χρόνια. Η ημερίδα θα πραγματοποιηθεί στις 10 Νοεμβρίου 2026, 09:30 - 18:00, στην Ακαδημία Αθηνών (Πανεπιστημίου 28, 10679, Αθήνα), με ομιλητές/ήτριες τις/τους: 
 - Lennard Fisk (Πρώην NASA Associate Administrator for Science and Applications)
-- Ralph L. McNutt Jr. (Eπικεφαλής των Επιστημών του Διαστήματος στο Εργαστήριο Εφαρμοσμένης Φυσικής του Πανεπιστημίου Johns Hopkins)
+- Ralph L. McNutt Jr. (Επικεφαλής των Επιστημών του Διαστήματος στο Εργαστήριο Εφαρμοσμένης Φυσικής του Πανεπιστημίου Johns Hopkins)
 - Nicola Fox (NASA Associate Administrator for the Science Mission Directorate)
 - Thomas Zurbuchen (Πρώην NASA Associate Administrator for the Science Mission Directorate)
 - Nick Sergis (Διευθύνων Σύμβουλος του Ελληνικού Κέντρου Διαστήματος)
 - Athena Coustenis (Διευθύντρια Ερευνών στο CNRS στο Αστεροσκοπείο του Παρισιού)
 - Stamatios M. Krimigis (Τέως Πρόεδρος της Ακαδημίας Αθηνών, 
 Επόπτης του ΚΕ.Δ.Ε.Τ. και Επικεφαλής Ερευνητής των Voyager 1 και Voyager 2)
-- Kostas Dialynas (∆ιευθύνων το ΚΕ.Δ.Ε.Τ., μέλος του SSEWG της ESA, 
+- Kostas Dialynas (Διευθύνων το ΚΕ.Δ.Ε.Τ., μέλος του SSEWG της ESA, 
 Συν-Ερευνητής των Voyager 1 και Voyager 2).
 
 Περισσότερες πληροφορίες στην [Ιστοσελίδα του ΚΕ.Δ.Ε.Τ.](https://www.academyofathens.gr/el/ereyna/kentra/ereyna-diastimatos/nea/anakoinoseis)
