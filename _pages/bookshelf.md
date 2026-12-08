@@ -1,6 +1,6 @@
 ---
 layout: book-shelf
-title: Βιβλιοπήκη
+title: Βιβλιοθήκη
 permalink: /book-shelf/
 nav: true
 nav_order: 6
