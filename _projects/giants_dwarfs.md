@@ -34,7 +34,7 @@ giscus_comments: false
 
 **Συγγραφέας**: [Γιάννης Κοντογιάννης]({{ '/authors/' | relative_url }}#kontogiannis)
 
-**Επιστημονικός επιμελητής (peer review)**: [Αλέξανδρος Νίντος](https://physics.uoi.gr/prosopiko/nintos-alexandros/)
+**Επιστημονικός Κριτής (peer review)**: [Αλέξανδρος Νίντος](https://physics.uoi.gr/prosopiko/nintos-alexandros/)
 
 **ISBN13**: 9786181004365
 

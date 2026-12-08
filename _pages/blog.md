@@ -84,7 +84,7 @@ pagination:
                     {% assign year = post.date | date: "%Y" %}
 
                     <p class="post-meta">
-                      {{ read_time }} min read &nbsp; &middot; &nbsp;
+                      {{ read_time }} {% if read_time == 1 %}λεπτό{% else %}λεπτά{% endif %} ανάγνωσης &nbsp; &middot; &nbsp;
                       <a href="{{ year | prepend: '/blog/' | relative_url }}">
                         <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
                     </p>
@@ -141,8 +141,8 @@ pagination:
       </h3>
       <p>{{ post.description }}</p>
       <p class="post-meta">
-        {{ read_time }} min read &nbsp; &middot; &nbsp;
-        {{ post.date | date: '%B %d, %Y' }}
+        {{ read_time }} {% if read_time == 1 %}λεπτό{% else %}λεπτά{% endif %} ανάγνωσης &nbsp; &middot; &nbsp;
+        {%- assign gr_months = 'Ιανουαρίου,Φεβρουαρίου,Μαρτίου,Απριλίου,Μαΐου,Ιουνίου,Ιουλίου,Αυγούστου,Σεπτεμβρίου,Οκτωβρίου,Νοεμβρίου,Δεκεμβρίου' | split: ',' -%}{%- assign gr_m = post.date | date: '%-m' | minus: 1 -%}{{ post.date | date: '%-d' }} {{ gr_months[gr_m] }} {{ post.date | date: '%Y' }}
         {% if post.external_source %}
         &nbsp; &middot; &nbsp; {{ post.external_source }}
         {% endif %}
