@@ -2,7 +2,7 @@
 layout: book-review
 title: BepiColombo finally reaches Mercury after eight-year odyssey
 author: Davide Castelvecchi
-cover: assets/img/book_covers/the_godfather.jpg
+cover: assets/img/book_covers/BepiColombo_Mercury2026.jpg
 olid: # use Open Library ID to fetch cover (if no `cover` is provided)
 isbn: # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
 categories: Space Science
