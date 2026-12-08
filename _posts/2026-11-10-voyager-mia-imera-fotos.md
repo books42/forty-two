@@ -14,7 +14,7 @@ related_posts: false
   {% include figure.liquid path="assets/img/Voyager_LightDay_Athens.jpg" class="img-fluid" alt="Voyager OLD Athens Poster" %}
 </div>
 
-Οι αποστολές [Voyager](https://science.nasa.gov/mission/voyager/), με επικεφαλής την Αμερικανική Υπηρεσία Διαστήματος (National Aeronautics and Space Administration; NASA) βρίσκονται στο διάστημα εδώ και 49 χρόνια. Η ημερίδα θα πραγματοποιηθεί στις 10 Νοεμβρίου 2026, 09:30 - 18:00, στην Ακαδημία Αθηνών (Πανεπιστημίου 28, 10679, Αθήνα), με ομιλητές/ήτριες τις/τους: 
+Οι αποστολές [Voyager](https://science.nasa.gov/mission/voyager/), με επικεφαλής την Αμερικανική Υπηρεσία Διαστήματος (National Aeronautics and Space Administration; NASA), βρίσκονται στο διάστημα εδώ και 49 χρόνια. Η ημερίδα θα πραγματοποιηθεί στις 10 Νοεμβρίου 2026, 09:30 - 18:00, στην Ακαδημία Αθηνών (Πανεπιστημίου 28, 10679, Αθήνα), με ομιλητές/ήτριες τις/τους: 
 - Lennard Fisk (Πρώην NASA Associate Administrator for Science and Applications)
 - Ralph L. McNutt Jr. (Επικεφαλής των Επιστημών του Διαστήματος στο Εργαστήριο Εφαρμοσμένης Φυσικής του Πανεπιστημίου Johns Hopkins)
 - Nicola Fox (NASA Associate Administrator for the Science Mission Directorate)

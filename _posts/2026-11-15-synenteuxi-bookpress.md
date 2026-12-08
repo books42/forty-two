@@ -6,7 +6,7 @@ categories: νέα
 related_posts: false
 ---
 
-Οι επιμελητές της Σειράς **Forty-Two**, Κωνσταντίνος Διαλυνάς και Κωνσταντίνος Νικολόπουλος, μίλησαν στον Σόλωνα Παπαγεωργίου για το [Bookpress](https://bookpress.gr/sinenteuxeis/ellines/27332-epistimoniki-seira-42-diastima-klimatiki-krisi-kai-ta-megala-themata-tis-epoxis-mas-mia-syzitisi-me-tous-dimiourgoys-tis) για το πώς γεννήθηκε η Σειρά και τι επιδιώκει.
+Οι επιμελητές της Σειράς **Forty-Two**, Κωνσταντίνος Διαλυνάς και Κωνσταντίνος Νικολόπουλος, μίλησαν στο [Bookpress](https://bookpress.gr/sinenteuxeis/ellines/27332-epistimoniki-seira-42-diastima-klimatiki-krisi-kai-ta-megala-themata-tis-epoxis-mas-mia-syzitisi-me-tous-dimiourgoys-tis), στον Σόλωνα Παπαγεωργίου, για το πώς γεννήθηκε η Σειρά και τι επιδιώκει.
 
 Στη συζήτηση αναφέρονται, μεταξύ άλλων:
 
