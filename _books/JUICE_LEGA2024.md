@@ -20,6 +20,6 @@ After nearly one year into its elaborate eight-year journey toward Jupiter and i
 
 The image shows th JUICE spacecraft approaching Earth (artist’s impression). Credit: ESA/Lightcurve Films/R. Andres
 
-Read more in the relevant Nature article: [https://doi.org/10.1038/d41586-024-02619-8](doi: https://doi.org/10.1038/d41586-024-02619-8)
+Read more in the relevant Nature article: [https://doi.org/10.1038/d41586-024-02619-8](https://doi.org/10.1038/d41586-024-02619-8)
 
 
