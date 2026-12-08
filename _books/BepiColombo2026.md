@@ -14,7 +14,7 @@ finished: 2026-11-21
 released: 2026
 stars: 5
 goodreads_review: 
-status: Space Science
+status: Space
 ---
 After an epic eight-year journey, the European and Japanese BepiColombo spacecraft has arrived at Mercury. It is only the second mission — after NASA’s MESSENGER in 2011 — to enter orbit around the innermost planet of the Solar System. The BepiColombo probes will follow different paths around the planet to study its surface and surroundings. 
 
