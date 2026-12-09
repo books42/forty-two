@@ -10,4 +10,4 @@ related_posts: false
 
 Με τη συγγραφέα θα συνομιλήσουν οι: Χριστίνα Αναγνωστοπούλου (επιστημονική κριτής της έκδοσης), Κωνσταντίνος Νικολόπουλος (επιμελητής της Σειράς Forty-Two, 42), και Κωνσταντίνος Παπαδόπουλος (Εκδόσεις Διόπτρα).
 
-Παρακολουθείστε την εκδήλωση στο YouTube: [https://www.youtube.com/watch?v=i_kCQrGJhJM](https://www.youtube.com/watch?v=i_kCQrGJhJM).
+Παρακολουθείστε την εκδήλωση στο YouTube: [https://www.youtube.com/watch?v=uIOKjtVlK54&t=6s](https://www.youtube.com/watch?v=uIOKjtVlK54&t=6s).
