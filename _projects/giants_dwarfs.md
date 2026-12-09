@@ -36,13 +36,13 @@ giscus_comments: false
 
 **Επιστημονικός Κριτής (peer review)**: [Αλέξανδρος Νίντος](https://physics.uoi.gr/prosopiko/nintos-alexandros/)
 
-**ISBN13**: 9786181004365
+**ISBN13**: 978-618-10-0436-5
 
 **Εκδότης**: [ΔΙΟΠΤΡΑ](https://www.dioptra.gr/seires/series-42)
 
 **Αριθμός σελίδων**: 224
 
-**Διαστάσεις**: 21x14
+**Διαστάσεις**: 14.0 x 20.5
 
 **Ημερομηνία έκδοσης**: 21/10/2026
 
