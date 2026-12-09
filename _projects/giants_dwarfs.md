@@ -36,7 +36,7 @@ giscus_comments: false
 
 **Επιστημονικός Κριτής (peer review)**: [Αλέξανδρος Νίντος](https://physics.uoi.gr/prosopiko/nintos-alexandros/)
 
-**ISBN13**: 978-618-10-0436-5
+**ISBN**: 978-618-10-0436-5
 
 **Εκδότης**: [ΔΙΟΠΤΡΑ](https://www.dioptra.gr/seires/series-42)
 
