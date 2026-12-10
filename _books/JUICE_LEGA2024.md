@@ -8,7 +8,7 @@ isbn: # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
 categories: Space Science
 tags: top-100
 buy_link: https://www.nature.com/articles/d41586-024-02619-8
-date: 2026-11-21
+date: 2024-08-15
 started: 2024-08-15
 finished: 2024-08-15
 released: 2024
