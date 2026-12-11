@@ -14,7 +14,7 @@ finished: 2026-12-07
 released: 2026
 stars: 4
 goodreads_review: 
-status: Finished
+status: Quantum
 ---
 At the heart of many quantum computers lies a tiny metal sandwich known as a Josephson junction. For decades, physicists have cooked it up using the same recipe. A new Josephson junction outperforms conventional versions in tests of superconducting qubits.
 
