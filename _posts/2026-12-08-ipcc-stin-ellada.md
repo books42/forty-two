@@ -22,6 +22,6 @@ related_posts: false
 Η εκδήλωση πραγματοποιείται στο πλαίσιο της Συνάντησης Εμπειρογνωμόνων για τη Βελτίωση της Προσβασιμότητας, της Αναγνωσιμότητας και της Σαφήνειας των Εκθέσεων της IPCC (9-10 Δεκεμβρίου 2026), και διοργανώνεται από το Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών (Δρ. Μαρία Χατζάκη) και το Εθνικό Αστεροσκοπείο Αθηνών (Δρ. Χρήστος Γιαννακόπουλος).
 
 Παρακολουθείστε την εκδήλωση στο YouTube: [https://www.youtube.com/live/Lhk_u3B9m74](https://www.youtube.com/live/Lhk_u3B9m74)
-ή ενημερωθείτε από τη σχετική ανάρτηση του Πανεπιστημίου Αθηνών: [https://hub.uoa.gr/ipcc-how-science-informs-climate-action-o-proedros-tis-ipcc-sir-jim-skea-sto-panepistimio-athinon/]
+ή ενημερωθείτε από τη σχετική ανάρτηση του Πανεπιστημίου Αθηνών: [https://hub.uoa.gr/ipcc-how-science-informs-climate-action-o-proedros-tis-ipcc-sir-jim-skea-sto-panepistimio-athinon/](https://hub.uoa.gr/ipcc-how-science-informs-climate-action-o-proedros-tis-ipcc-sir-jim-skea-sto-panepistimio-athinon/). 
 
 Σχετικό βιβλίο με το θέμα της εκδήλωσης: [Η μπλε τελεία](https://www.dioptra.gr/vivlia/istoria-filosofia-politismoi/i-mple-teleia) της [Μαρίας Χατζάκη (ΕΚΠΑ)]({{ '/authors/' | relative_url }}#hatzaki).
