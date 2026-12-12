@@ -210,7 +210,7 @@ html[data-theme-setting="light"] {
 // Background image across the whole site
 body {
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
+    linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)),
     url("/assets/img/42-bkg.jpg");
   background-size: cover;
   background-position: center;
@@ -218,7 +218,5 @@ body {
 }
 
 html[data-theme="dark"] body {
-  background-image:
-    linear-gradient(rgba(33, 37, 41, 0.88), rgba(33, 37, 41, 0.88)),
-    url("/assets/img/42-bkg.jpg");
+  background-image: url("/assets/img/42-bkg-dark.jpg");
 }
