@@ -209,12 +209,14 @@ html[data-theme-setting="light"] {
 
 // Background image across the whole site
 body {
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
-    url("/assets/img/42-bkg.jpg");
+  background-image: url("/assets/img/42-bkg-light.jpg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
+}
+
+html[data-theme="dark"] body {
+  background-image: url("/assets/img/42-bkg-dark.jpg");
 }
 
 html[data-theme="dark"] body {
