@@ -211,7 +211,7 @@ html[data-theme-setting="light"] {
 body {
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
-    url("/assets/img/42-bkg.png");
+    url("/assets/img/42-bkg.jpg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -220,5 +220,5 @@ body {
 html[data-theme="dark"] body {
   background-image:
     linear-gradient(rgba(33, 37, 41, 0.88), rgba(33, 37, 41, 0.88)),
-    url("/assets/img/background.jpg");
+    url("/assets/img/42-bkg.jpg");
 }
