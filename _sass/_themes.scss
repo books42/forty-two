@@ -206,3 +206,19 @@ html[data-theme-setting="light"] {
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
 }
+
+// Background image across the whole site
+body {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
+    url("/assets/img/42-bkg.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+html[data-theme="dark"] body {
+  background-image:
+    linear-gradient(rgba(33, 37, 41, 0.88), rgba(33, 37, 41, 0.88)),
+    url("/assets/img/background.jpg");
+}
