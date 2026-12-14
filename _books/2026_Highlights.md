@@ -19,6 +19,10 @@ status: Finished
 
 **Raptor takes flight (Andrew McCarthy/cosmicbackgroud)**. Photographer Andrew McCarthy risked an expensive camera lens to get this hair-raisingly close shot of the Raptor 3 rocket engines at full throttle during the twelfth flight test of SpaceX’s Starship launch vehicle on 22 May.
 
+<br>
+<br>
+<br>
+
 <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_02.jpg" class="img-fluid" alt="2026_02" %}
 </div>
