@@ -22,8 +22,15 @@ status: Finished
 **Neon neurons (Bruno Cisterna & Eric Vitriol)**. This super-resolution shot of human neurons growing inside a microfluidic chamber won seventh place in the 2026 Nikon Small World competition. The researchers who captured it — Bruno Cisterna and Eric Vitriol at Augusta University in Georgia — use neurons derived from reprogrammed skin cells to investigate the cellular mechanisms underlying neurodegenerative diseases.
 
  <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
-  {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_02.jpg" class="img-fluid" alt="neurons" %}
+  {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_02.jpg" class="img-fluid" alt="2026_03" %}
 </div>
+
+**Moon selfie (NASA)**. In April, four NASA astronauts (above) made history during their fly-by around the Moon as part of Artemis II — the first human-led lunar mission since 1972. The Orion spacecraft launched from Florida and travelled some 400,000 kilometres from Earth. During the fly-by, the crew witnessed a solar eclipse (below) that lasted nearly one hour.
+
+ <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
+  {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_03.jpg" class="img-fluid" alt="2026_03" %}
+</div>
+
 
 The best science images of 2026: Marvels of microscopy, daring space missions and more.
 
