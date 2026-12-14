@@ -50,6 +50,9 @@ status: Finished
 </div>
 **Hands up! (Armando Ochoa Aguilar)**. These googly eyed hatchings are critically endangered red handfish (Thymichthys politus). The newborns still carry their yolk sacs, which provide food during their first days. The fish were bred as part of a conservation project at the University of Tasmania in Hobart, Australia.
 
+<br>
+<br>
+
 <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_06.jpg" class="img-fluid" alt="2026_06" %}
 </div>
