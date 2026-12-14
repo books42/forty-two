@@ -35,6 +35,9 @@ status: Finished
 </div>
 **Moon selfie (NASA)**. In April, four NASA astronauts (above) made history during their fly-by around the Moon as part of Artemis II — the first human-led lunar mission since 1972. The Orion spacecraft launched from Florida and travelled some 400,000 kilometres from Earth. During the fly-by, the crew witnessed a solar eclipse (below) that lasted nearly one hour.
 
+<br>
+<br>
+
 <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_04.jpg" class="img-fluid" alt="2026_04" %}
 </div> 
