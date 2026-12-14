@@ -28,6 +28,8 @@ status: Finished
 </div>
 **Neon neurons (Bruno Cisterna & Eric Vitriol)**. This super-resolution shot of human neurons growing inside a microfluidic chamber won seventh place in the 2026 Nikon Small World competition. The researchers who captured it — Bruno Cisterna and Eric Vitriol at Augusta University in Georgia — use neurons derived from reprogrammed skin cells to investigate the cellular mechanisms underlying neurodegenerative diseases.
 
+<br>
+
 <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_03.jpg" class="img-fluid" alt="2026_03" %}
 </div>
