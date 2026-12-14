@@ -2,7 +2,7 @@
 layout: book-review
 title: Best Science Images of 2026
 author: Nature Magazine (Online)
-cover: /assets/img/book_covers/2026_highlights/2026_01.jpg
+cover: assets/img/book_covers/2026_highlights/2026_01.jpg
 olid: # use Open Library ID to fetch cover (if no `cover` is provided)
 isbn: # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
 categories: Science Pictures
