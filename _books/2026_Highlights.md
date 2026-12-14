@@ -19,6 +19,9 @@ status: Finished
 
 **Raptor takes flight (Andrew McCarthy/cosmicbackgroud)**. Photographer Andrew McCarthy risked an expensive camera lens to get this hair-raisingly close shot of the Raptor 3 rocket engines at full throttle during the twelfth flight test of SpaceX’s Starship launch vehicle on 22 May.
 
+<br>
+<br>
+
 **Neon neurons (Bruno Cisterna & Eric Vitriol)**. This super-resolution shot of human neurons growing inside a microfluidic chamber won seventh place in the 2026 Nikon Small World competition. The researchers who captured it — Bruno Cisterna and Eric Vitriol at Augusta University in Georgia — use neurons derived from reprogrammed skin cells to investigate the cellular mechanisms underlying neurodegenerative diseases.
 
  <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
