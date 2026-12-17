@@ -3,7 +3,7 @@ layout: page
 title: Βιβλία
 permalink: /42books/
 description: Τα βιβλία μας
-nav: false
+nav: true
 nav_order: 2
 horizontal: false
 ---
