@@ -1,7 +1,7 @@
 ---
 layout: book-shelf
 title: Βιβλιοθήκη
-permalink: /book-shelf/
+permalink: /book-shelf-old/
 nav: false
 nav_order: 6
 collection: books
