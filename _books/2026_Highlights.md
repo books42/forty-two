@@ -40,6 +40,7 @@ related_publications: false
 <br>
 <br>
 <br>
+<br>
 
 <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_04.jpg" class="img-fluid" alt="2026_04" %}
