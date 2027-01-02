@@ -10,7 +10,7 @@ related_posts: false
 διοργανώνει ημερίδα με αφορμή την ιστορικής σημασίας συγκυρία όπου το διαστημόπλοιο Voyager 1 θα βρεθεί στην κατάλληλη απόσταση, 
 περίπου 26 δισεκατομμύρια χιλιόμετρα, ώστε η επικοινωνία με τη Γη να απαιτεί ακριβώς 24 ώρες, ή διαφορετικά «μια ημέρα φωτός».
 
-<div style="float: right; width: 45%; max-width: 220px; margin: 0 0 1rem 1.5rem;">
+<div style="float: right; width: 65%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/Voyager_LightDay_Athens.jpg" class="img-fluid" alt="Voyager OLD Athens Poster" %}
 </div>
 
@@ -26,7 +26,7 @@ related_posts: false
 - Kostas Dialynas (Διευθύνων το ΚΕ.Δ.Ε.Τ., μέλος του SSEWG της ESA, 
 Συν-Ερευνητής των Voyager 1 και Voyager 2).
 
-Περισσότερες πληροφορίες στην [Ιστοσελίδα του ΚΕ.Δ.Ε.Τ.](https://www.academyofathens.gr/el/ereyna/kentra/ereyna-diastimatos/nea/anakoinoseis)
+Περισσότερες πληροφορίες στην [Ιστοσελίδα του ΚΕ.Δ.Ε.Τ.](https://www.academyofathens.gr/ereyna/kentra/ereyna-diastimatos/anakoinoseis/)
 
 Δείτε ολόκληρη την εκδήλωση: <a href="https://www.youtube.com/watch?v=kvTln7wfA48">https://www.youtube.com/watch?v=kvTln7wfA48</a> 
 
