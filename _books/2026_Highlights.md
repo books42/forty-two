@@ -37,11 +37,12 @@ related_publications: false
 
 <br>
 <br>
+<br>
+<br>
 
 <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_04.jpg" class="img-fluid" alt="2026_04" %}
 </div> 
-
 **Sizing up cells (Felix Mikus, Dudin & Dey Labs)**. This colony of green algae (Stephanosphaera pluvialis) was captured using a technique called expansion microscopy, which involves physically enlarging biological samples by embedding them in a polymer gel that swells. The algae normally live in rainwater puddles and rock pools. Here, their microtubules have been labelled in green, and areas of high protein density in magenta.
 
 <br>
