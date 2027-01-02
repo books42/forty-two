@@ -6,11 +6,11 @@ categories: νέα
 related_posts: false
 ---
 
-Το [Κέντρο Διαστημικής Έρευνας και Τεχνολογίας](https://www.academyofathens.gr/el/ereyna/kentra/ereyna-diastimatos/to-kentro) της Ακαδημίας Αθηνών (Διευθύνων: Κων/νος Διαλυνάς, επιμελητής της Σειράς 42) 
+Το [Κέντρο Διαστημικής Έρευνας και Τεχνολογίας](https://www.academyofathens.gr/research-centers/kentro-diastimikis-ereynas-kai-tehnologias/) της Ακαδημίας Αθηνών (Διευθύνων: Κων/νος Διαλυνάς, επιμελητής της Σειράς 42) 
 διοργανώνει ημερίδα με αφορμή την ιστορικής σημασίας συγκυρία όπου το διαστημόπλοιο Voyager 1 θα βρεθεί στην κατάλληλη απόσταση, 
 περίπου 26 δισεκατομμύρια χιλιόμετρα, ώστε η επικοινωνία με τη Γη να απαιτεί ακριβώς 24 ώρες, ή διαφορετικά «μια ημέρα φωτός».
 
-<div style="float: right; width: 65%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
+<div style="float: right; width: 55%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/Voyager_LightDay_Athens.jpg" class="img-fluid" alt="Voyager OLD Athens Poster" %}
 </div>
 
