@@ -101,6 +101,7 @@ footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
+books_in_search: true
 bib_search: true
 
 # Dimensions
