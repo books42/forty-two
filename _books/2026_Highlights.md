@@ -1,12 +1,14 @@
 ---
 layout: page
 title: Best Science Images of 2026
-description: Nature Magazine (Online)
+description: Nature Magazine
 img: assets/img/book_covers/2026_highlights/2026_01.jpg
 importance: 1
 category: 2026
 related_publications: false
 ---
+
+The best science images of 2026: Marvels of microscopy, daring space missions and more. 
 
 <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_01.jpg" class="img-fluid" alt="2026_01" %}
@@ -84,7 +86,6 @@ This photo depicts one solution: community members spread non-native pine branch
 </div>
 **Fiery future (Maximilien Lamy/AFP/Getty)**. Agnese Abrusci (Senior Media Editor). Beachgoers sit on the shores of Lake Lacanau in southwestern France in July, as a wildfire that forced more than 20,000 people to evacuate rages in the distance. To me, this photograph feels like a dystopian postcard. Its narrative power is in the juxtaposition of the familiar summer holiday scene in the foreground and the apocalyptic landscape unfolding in the background. Somewhere between the beach umbrella and the burning horizon lies a stark portrait of our collective response to the climate crisis. The world is on fire, but perhaps the flames are not yet close enough for us to leave our deckchairs.
 
-
-The best science images of 2026: Marvels of microscopy, daring space missions and more. Read more in the relevant Nature article: [https://www.nature.com/immersive/d41586-026-03984-2/index.html](https://www.nature.com/immersive/d41586-026-03984-2/index.html)
+Read more in the relevant Nature article: [https://www.nature.com/immersive/d41586-026-03984-2/index.html](https://www.nature.com/immersive/d41586-026-03984-2/index.html)
 
 
