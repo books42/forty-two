@@ -69,6 +69,9 @@ The best science images of 2026: Marvels of microscopy, daring space missions an
 </div>
 **World view (NASA via Getty Images)**. Tom Houghton (Locum Managing Media Editor). I was very moved by this image of NASA astronaut Christina Koch in silhouette looking back at Earth from a window aboard the Orion spacecraft as crew of the Artemis II mission travelled towards the Moon. It has a wistful majesty and reminds me of the famous Blue Marble photograph taken during the Apollo 17 mission in 1972. That Apollo mission was the last time humans set foot on the Moon, so the comparison feels particularly poignant at a time when brave astronauts such as Koch are striving to get us back there.
 
+<br>
+<br>
+
 <div style="float: right; width: 50%; max-width: 420px; margin: 0 0 1rem 1.5rem;">
   {% include figure.liquid path="assets/img/book_covers/2026_highlights/2026_07.jpg" class="img-fluid" alt="2026_07" %}
 </div>
